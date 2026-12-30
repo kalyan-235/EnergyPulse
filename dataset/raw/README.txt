@@ -1,0 +1,1 @@
+demo_smart_meter.csv is synthetic data generated for software testing only. Each row is interval energy in kWh at 30-minute intervals. Replace with a properly licensed real dataset for research evaluation.
